@@ -1,0 +1,67 @@
+.footer{
+    color:#d9d9d9;
+    background-color: #323232;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap:20px;
+    padding: 20px 8vw;
+    padding-top:80px;
+}
+.footer-content{
+    width: 100%;
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap:80px;
+}
+
+.footer-content-left{
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    gap:20px;
+}
+.footer-content-left img{
+    align-items: start;
+    padding:3px;
+    
+}
+
+.footer-content-right {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    gap: 20px;
+}
+
+.footer-content-center{
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    gap:20px;
+}
+/* Footer.css */
+
+/* ... (other styles for .footer, .footer-content, etc.) ... */
+
+.footer hr {
+    /* Remove any default browser border which can sometimes be tricky */
+    border: none; 
+    
+    /* Set the desired height for the line */
+    height: 1px; 
+    
+    /* Ensure it spans the full width of its parent (.footer) */
+    width: 100%; 
+    
+    /* Set the color of the line */
+    background-color: #e2e2e2; /* Choose your desired color, e.g., a light gray */
+    
+    /* Just in case, remove any accidental border-radius */
+    border-radius: 0; 
+}
+
+/* You might also want a small margin around it for spacing */
+.footer hr {
+    margin: 20px 0; /* 20px on top/bottom, 0 on left/right */
+}
